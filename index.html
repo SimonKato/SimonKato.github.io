@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<header>
+  <div>
+    <h1>{{ site.name }}</h1>
+    <p>I'm a PhD student in Computer Science at the <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a>, advised by Nancy M. Amato in the Parasol Lab. I work on robot learning and planning under uncertainty: using learned priors to guide planners and reinforcement learning, from Gaussian-process-guided Monte Carlo planning to one-shot imitation via key-pose-guided RL.</p>
+    <p>Previously, I was an R&amp;D intern at Sandia National Laboratories and a member of <a href="https://kkhauser.web.illinois.edu/">Kris Hauser</a>'s <a href="https://motion.cs.illinois.edu/">Intelligent Motion Lab</a>.</p>
+    <p class="links">
+      <a href="https://mailhide.io/e/1VGMXnJZ">Email</a> &nbsp;/&nbsp;
+      <a href="{{ '/pdfs/CV.pdf' | relative_url }}">CV</a> &nbsp;/&nbsp;
+      <a href="https://github.com/SimonKato">GitHub</a> &nbsp;/&nbsp;
+      <a href="https://scholar.google.com/citations?user=fEvPguYAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;/&nbsp;
+      <a href="https://www.linkedin.com/in/simon-kato-110a628b/">LinkedIn</a>
+    </p>
+  </div>
+  <img src="{{ '/images/simon-pfp.jpg' | relative_url }}" alt="{{ site.name }}">
+</header>
+
+<h2>Research</h2>
+<p class="note">The parking thumbnail replays a real run of the planner. The others are illustrations of the method.</p>
+{% for item in site.data.research %}{% include row.html item=item %}{% endfor %}
+
+<h2>Projects</h2>
+{% for item in site.data.projects %}{% include row.html item=item %}{% endfor %}
+
+<h2>Off the clock</h2>
+<p>When I'm not in the lab, I'm usually climbing.</p>
+<div class="climb">
+  {% for clip in site.data.climbing %}{% assign file = clip.name | prepend: '/videos/climb-' | relative_url %}
+  <button type="button" class="clip" aria-label="Play or pause climbing clip, {{ clip.caption }}">
+    <video src="{{ file }}.mp4" poster="{{ file }}.jpg" muted loop playsinline preload="none"></video>
+    {{ clip.caption }}
+  </button>
+  {% endfor %}
+</div>
+
+<script src="{{ '/js/project-viz.js' | relative_url }}"></script>
+<script src="{{ '/js/climbing.js' | relative_url }}"></script>
