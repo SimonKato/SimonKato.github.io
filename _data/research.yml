@@ -14,6 +14,8 @@
   authors: '<strong>Simon Kato</strong>, S. Thangeda, M. Ornik, Kris Hauser'
   venue: '<em>ICRA 2025 Workshop on Open Challenges in Robotics for Asset Inspection and Management</em>'
   text: 'M3CP plans over cheap and expensive sensors together, using a meta-trained multi-output Gaussian process as its belief. Cheap readings find where the expensive sensor is worth using.'
+  links:
+    - {name: paper, url: "https://mornik.web.illinois.edu/wp-content/uploads/KTOH25.pdf"}
 
 - title: 'Diagnostically Competitive Performance of a Physiology-Informed Generative Multi-Task Network for Contrast-Free CT Perfusion'
   viz: ct
