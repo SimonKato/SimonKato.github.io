@@ -1,0 +1,21 @@
+# One entry per row. `viz` picks an animation from js/project-viz.js; use `image: /path.jpg` instead for a picture.
+
+- title: 'Crazystack: Multi-Agent Autonomy Stack'
+  viz: crazystack
+  alt: 'Three quadrotors bidding for tasks and flying A-star paths'
+  venue: '<em>Sandia National Laboratories, 2025</em> &nbsp;·&nbsp; Python, ROS2'
+  text: 'A modular stack covering state estimation, A* planning, trajectory tracking and auction-based task allocation, run on Crazyflie 2.0 quadrotors with Vicon.'
+
+- title: 'GEMstack Autonomous Parking'
+  viz: parking
+  alt: 'Car driving between two parked trucks along the path its A-star search found'
+  venue: '<em>CS 588, UIUC, 2025</em> &nbsp;·&nbsp; Python, ROS'
+  text: 'I wrote the parking planner for the course''s GEM e4 vehicle: an A* search over car-like motions, forward and reverse, guided by Reeds–Shepp path length and checked against the car''s full outline. Teammates built the parking-spot detection. Reeds–Shepp code by Nathan Lichtlé.'
+  links:
+    - {name: code, url: "https://github.com/krishauser/GEMstack/tree/parking"}
+
+- title: 'POMDP Planning Framework'
+  viz: pomcp
+  alt: 'Monte Carlo tree search growing from a particle belief'
+  venue: '<em>Intelligent Motion Lab, 2023–2026</em> &nbsp;·&nbsp; Python, PyTorch, GPyTorch'
+  text: 'The solvers and numerical simulators I built to make M3CP possible. POMCP, POMCPOW, M3CP and Bayesian optimization baselines share one interface, with beliefs from multi-output Gaussian processes and experiments run as W&amp;B sweeps.'

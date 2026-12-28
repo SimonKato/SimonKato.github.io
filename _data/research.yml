@@ -1,0 +1,29 @@
+# One entry per row. `viz` picks an animation from js/project-viz.js; use `image: /path.jpg` instead for a picture.
+
+- title: 'One-Shot Imitation via Key-Pose-Guided Reinforcement Learning'
+  viz: keypose
+  alt: 'Robot arm moving a cube through key poses with tolerance boxes'
+  highlight: true
+  authors: '<strong>Simon Kato</strong>, R. Molina, C. Stoklosinski, K. Shaw, Nancy M. Amato'
+  venue: '<em>In preparation, target: IEEE Transactions on Robot Learning</em>'
+  text: 'A vision-language model turns one demonstration into sparse, object-relative key poses with per-axis tolerances. An RL teacher learns to track them and is then distilled into a student policy.'
+
+- title: 'Multi-Modal Informative Planning with a Gaussian Process Monte Carlo Planner'
+  viz: m3cp
+  alt: 'Robot exploring a belief map with cheap and expensive sensors'
+  authors: '<strong>Simon Kato</strong>, S. Thangeda, M. Ornik, Kris Hauser'
+  venue: '<em>ICRA 2025 Workshop on Open Challenges in Robotics for Asset Inspection and Management</em>'
+  text: 'M3CP plans over cheap and expensive sensors together, using a meta-trained multi-output Gaussian process as its belief. Cheap readings find where the expensive sensor is worth using.'
+
+- title: 'Diagnostically Competitive Performance of a Physiology-Informed Generative Multi-Task Network for Contrast-Free CT Perfusion'
+  viz: ct
+  alt: 'Non-contrast CT slice being translated into a perfusion map'
+  authors: 'W. Khan, J. Rees, K. B. See, <strong>Simon Kato</strong>, et al., R. Fang'
+  venue: '<em>Frontiers in Human Neuroscience, 2026</em> &nbsp;·&nbsp; earlier work: MAGIC, BMES 2021 &nbsp;·&nbsp; U.S. Patent 12,530,827 B2'
+  text: 'A generative network that predicts four brain perfusion maps from an ordinary non-contrast CT scan, so the patient needs no contrast injection.'
+  links:
+    - {name: paper, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12883745/"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2505.22673"}
+    - {name: code, url: "https://github.com/lab-smile/MAGIC"}
+    - {name: BMES abstract, url: "https://par.nsf.gov/biblio/10296316"}
+    - {name: patent, url: "https://patents.google.com/patent/US12530827B2/en"}

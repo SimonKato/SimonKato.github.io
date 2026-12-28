@@ -1,0 +1,12 @@
+{% assign item = include.item %}
+<div class="row{% if item.highlight %} hl{% endif %}">
+  {% if item.viz %}<canvas class="viz" data-viz="{{ item.viz }}" aria-label="{{ item.alt | escape }}"></canvas>
+  {% else %}<img class="viz" src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}">{% endif %}
+  <div>
+    <h3>{{ item.title }}</h3>
+    {% if item.authors %}<p>{{ item.authors }}</p>{% endif %}
+    <p>{{ item.venue }}</p>
+    <p>{{ item.text }}</p>
+    {% if item.links %}<p>{% for link in item.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% unless forloop.last %} / {% endunless %}{% endfor %}</p>{% endif %}
+  </div>
+</div>
