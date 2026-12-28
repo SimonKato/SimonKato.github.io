@@ -5,13 +5,13 @@
   alt: 'Robot arm moving a cube through key poses with tolerance boxes'
   highlight: true
   authors: '<strong>Simon Kato</strong>, R. Molina, C. Stoklosinski, K. Shaw, Nancy M. Amato'
-  venue: '<em>In preparation, target: IEEE Transactions on Robot Learning</em>'
+  venue: '<em>In preparation</em>'
   text: 'A vision-language model turns one demonstration into sparse, object-relative key poses with per-axis tolerances. An RL teacher learns to track them and is then distilled into a student policy.'
 
 - title: 'Multi-Modal Informative Planning with a Gaussian Process Monte Carlo Planner'
   viz: m3cp
   alt: 'Robot exploring a belief map with cheap and expensive sensors'
-  authors: '<strong>Simon Kato</strong>, S. Thangeda, M. Ornik, Kris Hauser'
+  authors: '<strong>Simon Kato</strong>, P. Thangeda, M. Ornik, Kris Hauser'
   venue: '<em>ICRA 2025 Workshop on Open Challenges in Robotics for Asset Inspection and Management</em>'
   text: 'M3CP plans over cheap and expensive sensors together, using a meta-trained multi-output Gaussian process as its belief. Cheap readings find where the expensive sensor is worth using.'
   links:

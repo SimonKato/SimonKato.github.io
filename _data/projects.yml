@@ -10,7 +10,7 @@
   viz: parking
   alt: 'Car driving between two parked trucks along the path its A-star search found'
   venue: '<em>CS 588, UIUC, 2025</em> &nbsp;·&nbsp; Python, ROS'
-  text: 'I wrote the parking planner for the course''s GEM e4 vehicle: an A* search over car-like motions, forward and reverse, guided by Reeds–Shepp path length and checked against the car''s full outline. Teammates built the parking-spot detection. Reeds–Shepp code by Nathan Lichtlé.'
+  text: 'I wrote the parking planner for the course''s GEM e4 vehicle: an A* search over car-like motions, forward and reverse, guided by Reeds–Shepp path length and checked against the car''s full outline. Teammates built the parking-spot detection, and together we parked the real car with it. Reeds–Shepp code by Nathan Lichtlé.'
   links:
     - {name: code, url: "https://github.com/krishauser/GEMstack/tree/parking"}
 
